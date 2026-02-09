@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Simple User Information Form</title>
+    <title>Dowery Calculator</title>
 
 <style>
    body{
-       background-color: rgb(236, 113, 97);
-       color: white;
+       background-color: rgb(160, 19, 0);
+       color: rgb(255, 255, 255);
        font-family: Arial, sans-serif;
        margin: 0;
        min-height: 100vh;
@@ -35,7 +35,7 @@
        background-color: rgba(0, 0, 0, 0.3);
        padding: 25px;
        border-radius: 15px;
-       box-shadow: 0 0 15px rgba(0,0,0,0.4);
+       box-shadow: 0 0 20px rgb(255, 220, 22);
    }
 
    input, select {
@@ -59,25 +59,18 @@
    }
 
    button:hover {
-       background: #ddd;
+       background: #dbdbdb;
    }
 
-   /* COUNTING ANIMATION BOX */
-   #count-box {
-       display: none;
-       font-size: 60px;
-       font-weight: bold;
-       text-align: center;
-       margin-top: 100px;
-   }
+
 </style>
 
 </head>
 <body>
 
-    <center> 
-        <h1>Nepal's First & Only Dowry Calculator</h1> 
-        <h3><i><u>You deserve best girl with best Dowry!</u></i></h3>
+    <center style="color: #ffbb00;" > 
+        <h1> Nepal's First & Only Dowry Calculator</h1> 
+        <h3 style="color: #ffbb00bb;"><i><u>You deserve best girl with best Dowry!</u></i></h3>
     </center>
 
     <div class="row-box" id="content-area">
@@ -89,10 +82,10 @@
         <div class="form-box">
             <h2>Groom Info:</h2>
 
-            <form id="groomForm">
+            <form id="groomForm" action="result.html">
 
                 <label>Name:</label>
-                <input type="text" name="name" required>
+                <input type="text" name="name" placeholder="Enter your Name." required>
 
                 <br><br>
 
@@ -114,75 +107,37 @@
                 <br><br>
 
                 <label>Age:</label>
-                <input type="number" name="age" required>
+                <input type="number" name="age" placeholder="Enter your Age." required>
 
                 <br><br>
 
                 <label>Profession:</label>
-                <input type="text" name="profession" required>
+                <input type="text" name="profession" placeholder="Enter your Profession." required>
 
                 <br><br>
 
                 <label>Family Annual Income:</label>
-                <input type="number" name="annual_income" required>
+                <input type="number" name="annual_income" placeholder="Enter your Annual Family Income." required>
 
                 <br><br>
 
                 <label>Monthly Salary:</label>
-                <input type="number" name="salary" required>
+                <input type="number" name="salary" placeholder="Enter your Monthly Salary." required>
 
                 <br><br>
 
                 <label>Education:</label>
-                <input type="text" name="education" required>
+                <input type="text" name="education" placeholder="Enter your Education Qualification." required>
 
                 <br><br>
 
                 <label>Residence:</label>
-                <input type="text" name="residence" required>
+                <input type="text" name="residence" placeholder="Enter your Residence." required>
 
                 <br><br>
-
-                <button type="submit">Submit</button>
+                <button type="submit" >Submit</button>
             </form>
         </div>
-
     </div>
-
-    <!-- COOL COUNTING ANIMATION -->
-    <div id="count-box">0</div>
-
-
-<script>
-document.getElementById("groomForm").addEventListener("submit", function(event) {
-    event.preventDefault();  
-
-    // Hide form & image
-    document.getElementById("content-area").style.display = "none";
-
-    // Show counting animation
-    document.getElementById("count-box").style.display = "block";
-
-    let count = 0;          
-    let finalValue = 20000;   // You can change this value
-    let speed = 8;           // Animation speed
-
-    let counter = setInterval(() => {
-        count += 10;
-        document.getElementById("count-box").innerText = count;
-
-        if (count >= finalValue) {
-            clearInterval(counter);
-
-            // Redirect after 1 second
-            setTimeout(() => {
-                window.location.href = "result.html"; // Change page name here
-            }, 1000);
-        }
-
-    }, speed);
-});
-</script>
-
 </body>
 </html>
