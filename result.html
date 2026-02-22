@@ -5,40 +5,72 @@
 
 <style>
     body {
-        background-color: #f7f2e8;
-        font-family: Arial, sans-serif;
         margin: 0;
-        padding: 0;
+        font-family: Arial, sans-serif;
+        background-color: #f5efe6;
         color: #333;
     }
 
+    /* Navigation Bar */
+    .navbar {
+        background-color: #7a0000;
+        padding: 15px 30px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .navbar h2 {
+        color: #ffd700;
+        margin: 0;
+    }
+
+    .nav-links a {
+        color: white;
+        text-decoration: none;
+        margin-left: 20px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+        color: #ffd700;
+    }
+
     .container {
-        width: 80%;
+        width: 85%;
         margin: auto;
-        padding: 30px;
+        padding: 30px 0;
     }
 
     h1 {
         text-align: center;
-        color: #b30000;
-        margin-bottom: 20px;
+        color: #7a0000;
+        margin-bottom: 30px;
     }
 
     .section {
         background: white;
-        padding: 20px;
-        margin-top: 20px;
-        border-radius: 10px;
-        box-shadow: 0 0 8px rgba(0,0,0,0.15);
+        padding: 25px;
+        margin-bottom: 25px;
+        border-radius: 12px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
     }
 
     h2 {
-        color: #b30000;
+        color: #7a0000;
         margin-bottom: 10px;
     }
 
     ul {
         line-height: 1.8em;
+    }
+
+    .quote {
+        color: #7a0000;
+        font-weight: bold;
+        margin-top: 15px;
+        font-size: 16px;
     }
 
     .sources a {
@@ -50,10 +82,27 @@
         text-decoration: underline;
     }
 
-</style>
+    footer {
+         background-color: #b30000;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 30px;
+    }
 
+</style>
 </head>
+
 <body>
+
+<!-- Navigation -->
+<div class="navbar">
+    <h2>Dowry Awareness</h2>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</div>
 
 <div class="container">
 
@@ -63,76 +112,66 @@
     <div class="section">
         <h2>What is Dowry?</h2>
         <p>
-            Dowry refers to the property, cash, gifts, or valuables demanded from the bride’s family during marriage. 
-            Although illegal in Nepal, the practice still exists in some communities, especially in the Terai region.
+            Dowry refers to money, property, or valuable gifts demanded from the bride’s family at the time of marriage.
+            Although legally prohibited in Nepal, this harmful practice still exists in some communities.
         </p>
     </div>
 
-    <!-- Harms and Deaths -->
+    <!-- Harms -->
     <div class="section">
         <h2>Harms Caused by Dowry</h2>
         <ul>
-            <li>Financial burden on the bride’s family</li>
-            <li>Domestic violence when dowry demands are not fulfilled</li>
-            <li>Forced marriage delays due to financial pressure</li>
-            <li>Emotional and psychological trauma for women</li>
-            <li>Cases of injuries, torture, and even deaths</li>
-        </ul>
-
-        <h3 style="color:#b30000;">Real Situations Reported in Nepal</h3>
-        <ul>
-            <li>Many cases in Madhesh Province involving violence due to additional dowry demands</li>
-            <li>Reports of wives being abandoned or beaten for not bringing more “gifts”</li>
-            <li>Organizations like WOREC Nepal documented multiple dowry-related abuse cases annually</li>
+            <li>Heavy financial burden on the bride’s family</li>
+            <li>Domestic violence when demands are not fulfilled</li>
+            <li>Emotional and psychological trauma</li>
+            <li>Marriage delays due to financial pressure</li>
+            <li>Cases of abuse and even deaths</li>
         </ul>
     </div>
 
-    <!-- Laws in Nepal -->
+    <!-- Laws -->
     <div class="section">
         <h2>Dowry Laws in Nepal</h2>
-        <p>Nepal has strict legal provisions outlawing dowry under the **Social Customs and Practices Act (2001)**.</p>
+        <p>
+            Nepal has strict legal provisions that criminalize dowry practices.
+        </p>
 
-        <h3>Key points:</h3>
         <ul>
-            <li>Demanding or giving dowry is <b>illegal</b> in Nepal.</li>
-            <li>Anyone caught demanding dowry can face fines and imprisonment.</li>
-            <li>Both the giver and taker of dowry can be legally punished.</li>
-            <li>Public ceremonies showing display of wealth + expensive gifts are restricted.</li>
-            <li>Women suffering from dowry-related abuse can file a complaint under domestic violence laws.</li>
-        </ul>
-
-        <h3>Punishments Include:</h3>
-        <ul>
-            <li>Fine up to Rs. 10,000 or more (depending on severity)</li>
-            <li>Imprisonment up to 6 months</li>
-            <li>Additional penalties for repeated or violent offenses</li>
+            <li>Demanding or giving dowry is illegal.</li>
+            <li>Offenders can face fines and imprisonment.</li>
+            <li>Both the giver and receiver can be punished.</li>
+            <li>Victims can file complaints under domestic violence laws.</li>
         </ul>
     </div>
 
-    <!-- Why Dowry Must End -->
+    <!-- Why End Dowry -->
     <div class="section">
         <h2>Why Dowry Must End</h2>
         <p>
-            Dowry is not a tradition — it is a social crime that destroys families.  
-            Ending dowry means protecting women’s dignity, equality, and human rights.  
-            A healthy marriage is based on respect, not transactions.
+            Dowry is not a tradition — it is a social injustice.  
+            Marriage should be based on love, equality, and mutual respect — not financial transactions.
         </p>
 
-        <p style="color:#b30000; font-weight:bold;">"A daughter is not a burden — and marriage should not be a business."</p>
+        <p class="quote">
+            "A daughter is not a burden — and marriage should never be a business."
+        </p>
     </div>
 
     <!-- Sources -->
     <div class="section sources">
         <h2>Sources & References</h2>
         <ul>
-            <li><a href="https://nltimes.gov.np" target="_blank">National Law Commission – Nepal (Dowry Act)</a></li>
-            <li><a href="https://www.worecnepal.org" target="_blank">WOREC Nepal – Violence Against Women Reports</a></li>
-            <li><a href="https://nepalpolice.gov.np" target="_blank">Nepal Police – Domestic Violence & Dowry Cases</a></li>
-            <li>Social Practices Reform Act (2001)</li>
+            <li><a href="https://nltimes.gov.np" target="_blank">National Law Commission – Nepal</a></li>
+            <li><a href="https://www.worecnepal.org" target="_blank">WOREC Nepal</a></li>
+            <li><a href="https://nepalpolice.gov.np" target="_blank">Nepal Police</a></li>
         </ul>
     </div>
 
 </div>
+
+<footer>
+    © 2026 Dowry Awareness Nepal | Say No to Dowry
+</footer>
 
 </body>
 </html>
