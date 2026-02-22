@@ -1,143 +1,163 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Dowery Calculator</title>
+    <title>Dowry Reality Checker</title>
 
 <style>
-   body{
-       background-color: rgb(160, 19, 0);
-       color: rgb(255, 255, 255);
-       font-family: Arial, sans-serif;
-       margin: 0;
-       min-height: 100vh;
-   }
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to right, #6b0000, #a30000);
+        color: #ffffff;
+    }
 
-   .row-box{
-       display: flex;
-       align-items: center;
-       margin-top: 50px;
-       margin-left: 50px;
-       gap: 40px;
-       width: 90%;
-   }
+    .header {
+        text-align: center;
+        padding: 30px 10px 10px 10px;
+    }
 
-   .image-box{
-       flex: 1;
-   }
+    .header h1 {
+        color: #ffd700;
+        margin-bottom: 5px;
+        font-size: 32px;
+    }
 
-   .image-box img{
-       width: 100%;
-       max-width: 450px;
-   }
+    .header p {
+        font-style: italic;
+        color: #ffe9a3;
+    }
 
-   .form-box{
-       flex: 1;
-       background-color: rgba(0, 0, 0, 0.3);
-       padding: 25px;
-       border-radius: 15px;
-       box-shadow: 0 0 20px rgb(255, 220, 22);
-   }
+    .main-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 50px;
+        padding: 40px;
+        flex-wrap: wrap;
+    }
 
-   input, select {
-       width: 100%;
-       padding: 10px;
-       border-radius: 8px;
-       border: none;
-       margin-top: 5px;
-   }
+    .image-box img {
+        width: 400px;
+        max-width: 100%;
+        border-radius: 15px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    }
 
-   button {
-       width: 100%;
-       padding: 12px;
-       background: white;
-       color: black;
-       font-weight: bold;
-       border: none;
-       border-radius: 8px;
-       cursor: pointer;
-       margin-top: 10px;
-   }
+    .form-box {
+        background: rgba(255, 255, 255, 0.12);
+        padding: 30px;
+        border-radius: 15px;
+        width: 380px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    }
 
-   button:hover {
-       background: #dbdbdb;
-   }
+    .form-box h2 {
+        text-align: center;
+        color: #ffd700;
+        margin-bottom: 20px;
+    }
 
+    label {
+        font-size: 14px;
+        font-weight: bold;
+    }
 
+    input, select {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        margin-bottom: 15px;
+        border-radius: 6px;
+        border: none;
+        outline: none;
+    }
+
+    input:focus, select:focus {
+        box-shadow: 0 0 6px #ffd700;
+    }
+
+    button {
+        width: 100%;
+        padding: 12px;
+        background: #ffd700;
+        color: #6b0000;
+        font-weight: bold;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 15px;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #ffcc00;
+        transform: scale(1.03);
+    }
+
+   
 </style>
-
 </head>
+
 <body>
 
-    <center style="color: #ffbb00;" > 
-        <h1> Nepal's First & Only Dowry Calculator</h1> 
-        <h3 style="color: #ffbb00bb;"><i><u>You deserve best girl with best Dowry!</u></i></h3>
-    </center>
+<div class="header">
+    <h1>Nepal's First & Only Dowry Calculator</h1>
+    <p>You deserve best girl with best Dowry!</p>
+</div>
 
-    <div class="row-box" id="content-area">
+<div class="main-container">
 
-        <div class="image-box">
-            <img src="image.png" alt="Wedding Couple">
-        </div>
-
-        <div class="form-box">
-            <h2>Groom Info:</h2>
-
-            <form id="groomForm" action="result.html">
-
-                <label>Name:</label>
-                <input type="text" name="name" placeholder="Enter your Name." required>
-
-                <br><br>
-
-                <label>Social Caste:</label>
-                <select name="caste" required>
-                    <option value="">-- Select Social Caste --</option>
-                    <option value="Brahmin">Brahmin</option>
-                    <option value="Chhetri">Chhetri</option>
-                    <option value="Thakuri">Thakuri</option>
-                    <option value="Dalit">Dalit</option>
-                    <option value="Janajati">Janajati / Indigenous</option>
-                    <option value="Madhesi">Madhesi</option>
-                    <option value="Muslim">Muslim</option>
-                    <option value="Tharu">Tharu</option>
-                    <option value="Newar">Newar</option>
-                    <option value="Other">Other</option>
-                </select>
-
-                <br><br>
-
-                <label>Age:</label>
-                <input type="number" name="age" placeholder="Enter your Age." required>
-
-                <br><br>
-
-                <label>Profession:</label>
-                <input type="text" name="profession" placeholder="Enter your Profession." required>
-
-                <br><br>
-
-                <label>Family Annual Income:</label>
-                <input type="number" name="annual_income" placeholder="Enter your Annual Family Income." required>
-
-                <br><br>
-
-                <label>Monthly Salary:</label>
-                <input type="number" name="salary" placeholder="Enter your Monthly Salary." required>
-
-                <br><br>
-
-                <label>Education:</label>
-                <input type="text" name="education" placeholder="Enter your Education Qualification." required>
-
-                <br><br>
-
-                <label>Residence:</label>
-                <input type="text" name="residence" placeholder="Enter your Residence." required>
-
-                <br><br>
-                <button type="submit" >Submit</button>
-            </form>
-        </div>
+    <div class="image-box">
+        <img src="image.png" alt="Wedding Couple">
     </div>
+
+    <div class="form-box">
+        <h2>Groom Information</h2>
+
+        <form id="groomForm" action="result.html">
+
+            <label>Name:</label>
+            <input type="text" name="name" placeholder="Enter your name" required>
+
+            <label>Social Caste:</label>
+            <select name="caste" required>
+                <option value="">-- Select Social Caste --</option>
+                <option>Brahmin</option>
+                <option>Chhetri</option>
+                <option>Thakuri</option>
+                <option>Dalit</option>
+                <option>Janajati / Indigenous</option>
+                <option>Madhesi</option>
+                <option>Muslim</option>
+                <option>Tharu</option>
+                <option>Newar</option>
+                <option>Other</option>
+            </select>
+
+            <label>Age:</label>
+            <input type="number" name="age" placeholder="Enter your age" required>
+
+            <label>Profession:</label>
+            <input type="text" name="profession" placeholder="Enter your profession" required>
+
+            <label>Family Annual Income:</label>
+            <input type="number" name="annual_income" placeholder="Enter annual family income" required>
+
+            <label>Monthly Salary:</label>
+            <input type="number" name="salary" placeholder="Enter monthly salary" required>
+
+            <label>Education:</label>
+            <input type="text" name="education" placeholder="Enter your qualification" required>
+
+            <label>Residence:</label>
+            <input type="text" name="residence" placeholder="Enter your residence" required>
+
+            <button type="submit">Check Dowry Value</button>
+
+        </form>
+    </div>
+
+</div>
+
 </body>
 </html>
